@@ -12,7 +12,86 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Kirna =====
-[1]Kirna       |12:47:35 | 29-11-2026| dashboard ERROR: dashboard http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Kirna       |14:42:43 | 30-11-2026| login OK @kirnasoraya | score=3630 rank=2187
+[1]Kirna       |14:42:43 | 30-11-2026| serverTime=2026-11-30T14:42:43.000Z local=2026-11-30T14:42:43.543Z
+--> [1]Kirna menjalankan: Claim Daily
+[1]Kirna       |14:42:45 | 30-11-2026| daily: OK +10 poin score=3640
+--> [1]Kirna menjalankan: Auto All Tasks (16 pending)
+[1]Kirna       |14:42:47 | 30-11-2026| [1/16] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127412612619165880
+[1]Kirna       |14:42:47 | 30-11-2026| delay 10s...
+[1]Kirna       |14:42:59 | 30-11-2026| [2/16] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127412485588554519
+[1]Kirna       |14:42:59 | 30-11-2026| delay 10s...
+[1]Kirna       |14:43:10 | 30-11-2026| [3/16] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127412514399059606
+[1]Kirna       |14:43:10 | 30-11-2026| delay 10s...
+[1]Kirna       |14:43:23 | 30-11-2026| [4/16] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127412550572643197
+[1]Kirna       |14:43:23 | 30-11-2026| delay 10s...
+[1]Kirna       |14:43:35 | 30-11-2026| [5/16] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127412730229781502
+[1]Kirna       |14:43:35 | 30-11-2026| delay 10s...
+[1]Kirna       |14:43:49 | 30-11-2026| [6/16] 1b6a1e76 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/kirnasoraya/status/2127412946670987764
+[1]Kirna       |14:43:49 | 30-11-2026| delay 10s...
+[1]Kirna       |14:44:02 | 30-11-2026| [7/16] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127412840117320681
+[1]Kirna       |14:44:02 | 30-11-2026| delay 10s...
+[1]Kirna       |14:44:14 | 30-11-2026| [8/16] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127413056637609639
+[1]Kirna       |14:44:14 | 30-11-2026| delay 10s...
+[1]Kirna       |14:44:28 | 30-11-2026| [9/16] a77eaf84 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/kirnasoraya/status/2127413054478552992
+[1]Kirna       |14:44:28 | 30-11-2026| delay 10s...
+[1]Kirna       |14:44:39 | 30-11-2026| [10/16] 2331b263 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/kirnasoraya/status/2127412934171976301
+[1]Kirna       |14:44:39 | 30-11-2026| delay 10s...
+[1]Kirna       |14:44:57 | 30-11-2026| [11/16] 1a6f7aeb (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/kirnasoraya/status/2127412943704210381
+[1]Kirna       |14:44:57 | 30-11-2026| delay 10s...
+[1]Kirna       |14:45:10 | 30-11-2026| [12/16] fefd4300 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/kirnasoraya/status/2127413208289172340
+[1]Kirna       |14:45:10 | 30-11-2026| delay 10s...
+[1]Kirna       |14:45:23 | 30-11-2026| [13/16] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127413140374284678
+[1]Kirna       |14:45:23 | 30-11-2026| delay 10s...
+[1]Kirna       |14:45:34 | 30-11-2026| [14/16] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127413404309062336
+[1]Kirna       |14:45:34 | 30-11-2026| delay 10s...
+[1]Kirna       |14:45:46 | 30-11-2026| [15/16] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127413470324535231
+[1]Kirna       |14:45:46 | 30-11-2026| delay 10s...
+[1]Kirna       |14:45:59 | 30-11-2026| [16/16] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/kirnasoraya/status/2127413218115575967
+[1]Kirna       |14:45:59 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Kirna       |14:46:01 | 30-11-2026| [1/1] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127380514701263 | proof=https://x.com/kirnasoraya/status/2127413337382994440
+--> [1]Kirna menjalankan: Watch Anime
+[1]Kirna       |14:46:02 | 30-11-2026| watch: semua video sudah completed
+--> [1]Kirna menjalankan: Read Article
+[1]Kirna       |14:46:02 | 30-11-2026| news: 35/35 artikel selesai dibaca
+[1]Kirna       |14:46:03 | 30-11-2026| mint eligibility: {"userId":"1918541717646835712","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@kirnasorayaa","status":"submitted","revision":"205491a8-9c83-40be-8664-4d81ef7eb
+[1]Kirna       |14:46:03 | 30-11-2026| news: semua artikel sudah dibaca
+--> [1]Kirna menjalankan: Quiz Anime
+--> [1]Kirna menjalankan: Music Missions (realtime, bisa lama!)
+[1]Kirna       |14:46:05 | 30-11-2026| music ERROR: missions http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+[1]Kirna       |14:46:05 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Kirna       |14:46:05 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Kirna       |14:46:05 | 30-11-2026| mission anime-completed-3: sudah diklaim
+--> [1]Kirna menjalankan: Claim Missions
+[1]Kirna       |14:46:06 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Kirna       |14:46:06 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Kirna       |14:46:06 | 30-11-2026| mission anime-completed-3: sudah diklaim
+--> [1]Kirna menjalankan: Check Eligibility
+
+--- eligibility [1]Kirna ---
+  @kirnasoraya | score=3630 rank=2187
+  tasks    [####----------------] 4/20
+  mission  music-listens-10:      claimed
+  mission  music-minutes-30:      claimed
+  mission  anime-completed-3:     claimed
+  quiz     [?]
+  watch    [####################] 22/17
+  music    [#################---] 11/13
+  artikel  [####################] 35/35
+  mint: requirementsMet=false mintOpen=false discord=true
+
+--> [1]Kirna menjalankan: Read Manga
+[1]Kirna       |14:46:07 | 30-11-2026| manga ERROR: manga-history http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
+--> [1]Kirna menjalankan: Get Gift
+[1]Kirna       |14:46:09 | 30-11-2026| gift: 3/12 belum diterima
+[1]Kirna       |14:46:09 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kirna       |14:46:12 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kirna       |14:46:15 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+--> [1]Kirna menjalankan: Setup Profile
+[1]Kirna       |14:46:17 | 30-11-2026| profile: bio="https://x.com/kirnasoraya" fav=mony rewardAt=1791693587
+[1]Kirna       |14:46:17 | 30-11-2026| profile: bonus sudah diklaim, skip
+--> [1]Kirna menjalankan: Bind Wallet
+[1]Kirna       |14:46:18 | 30-11-2026| wallet: sudah terikat KWfka75mmB... (solana)
 
 == RINGKASAN ==
-- Kirna: daily=- | tasks OK 0/0
+- Kirna: daily=claimed | tasks OK 12/17 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/0 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
