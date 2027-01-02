@@ -12,39 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Kirna =====
-[1]Kirna       |11:58:07 | 01-01-2027| login OK @kirnasoraya | score=5250 rank=755
-[1]Kirna       |11:58:07 | 01-01-2027| serverTime=2027-01-01T11:58:07.000Z local=2027-01-01T11:58:07.780Z
+[1]Kirna       |10:58:07 | 02-01-2027| login OK @kirnasoraya | score=5290 rank=738
+[1]Kirna       |10:58:07 | 02-01-2027| serverTime=2027-01-02T10:58:07.000Z local=2027-01-02T10:58:07.462Z
 --> [1]Kirna menjalankan: Claim Daily
-[1]Kirna       |11:58:09 | 01-01-2027| daily: OK +10 poin score=5260
---> [1]Kirna menjalankan: Auto All Tasks (3 pending)
-[1]Kirna       |11:58:10 | 01-01-2027| [1/3] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/kirnasoraya/status/2138967415829416138
-[1]Kirna       |11:58:10 | 01-01-2027| delay 10s...
-[1]Kirna       |11:58:22 | 01-01-2027| [2/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/kirnasoraya/status/2138967623600053501
-[1]Kirna       |11:58:22 | 01-01-2027| delay 10s...
-[1]Kirna       |11:58:34 | 01-01-2027| [3/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213894313531713 | proof=https://x.com/kirnasoraya/status/2138967840075218065
-[1]Kirna       |11:58:34 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Kirna       |11:58:35 | 01-01-2027| [1/1] a4e9e3a2 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"a4e9e3a2-2de2-470c-880e-4acde97334e3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138943135317135 | proof=https://x.com/kirnasoraya/status/2138967675783429704
+[1]Kirna       |10:58:08 | 02-01-2027| daily: OK +10 poin score=5300
+--> [1]Kirna menjalankan: Auto All Tasks (5 pending)
+[1]Kirna       |10:58:09 | 02-01-2027| [1/5] 0467e79a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/kirnasoraya/status/2139315025021054167
+[1]Kirna       |10:58:09 | 02-01-2027| delay 10s...
+[1]Kirna       |10:58:20 | 02-01-2027| [2/5] 0df2465c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/kirnasoraya/status/2139314849815802990
+[1]Kirna       |10:58:20 | 02-01-2027| delay 10s...
+[1]Kirna       |10:58:32 | 02-01-2027| [3/5] 264ed7db (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/kirnasoraya/status/2139315030637531702
+[1]Kirna       |10:58:32 | 02-01-2027| delay 10s...
+[1]Kirna       |10:58:43 | 02-01-2027| [4/5] 0b1202cd (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/kirnasoraya/status/2139315187153198214
+[1]Kirna       |10:58:43 | 02-01-2027| delay 10s...
+[1]Kirna       |10:58:55 | 02-01-2027| [5/5] b239531e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213931404823177 | proof=https://x.com/kirnasoraya/status/2139315092990282494
+[1]Kirna       |10:58:55 | 02-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Kirna       |10:58:56 | 02-01-2027| [1/1] 0467e79a (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0467e79a-7642-42dc-9949-564c6b1937fc","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2139314048231772 | proof=https://x.com/kirnasoraya/status/2139315240562686367
 --> [1]Kirna menjalankan: Watch Anime
-[1]Kirna       |11:58:36 | 01-01-2027| watch: semua video sudah completed
+[1]Kirna       |10:58:56 | 02-01-2027| watch: semua video sudah completed
 --> [1]Kirna menjalankan: Read Article
-[1]Kirna       |11:58:37 | 01-01-2027| news: 38/38 artikel selesai dibaca
-[1]Kirna       |11:58:38 | 01-01-2027| mint eligibility: {"userId":"1918541717646835712","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@kirnasorayaa","status":"submitted","revision":"205491a8-9c83-40be-8664-4d81ef7eb
-[1]Kirna       |11:58:38 | 01-01-2027| news: semua artikel sudah dibaca
+[1]Kirna       |10:58:57 | 02-01-2027| news: 38/38 artikel selesai dibaca
+[1]Kirna       |10:58:58 | 02-01-2027| mint eligibility: {"userId":"1918541717646835712","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@kirnasorayaa","status":"submitted","revision":"205491a8-9c83-40be-8664-4d81ef7eb
+[1]Kirna       |10:58:58 | 02-01-2027| news: semua artikel sudah dibaca
 --> [1]Kirna menjalankan: Quiz Anime
 --> [1]Kirna menjalankan: Music Missions (realtime, bisa lama!)
-[1]Kirna       |11:58:39 | 01-01-2027| music: kedua misi sudah tercapai, stop
-[1]Kirna       |11:58:40 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Kirna       |11:58:40 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Kirna       |11:58:40 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Kirna       |10:58:59 | 02-01-2027| music: kedua misi sudah tercapai, stop
+[1]Kirna       |10:58:59 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Kirna       |10:58:59 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Kirna       |10:58:59 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Kirna menjalankan: Claim Missions
-[1]Kirna       |11:58:40 | 01-01-2027| mission music-listens-10: sudah diklaim
-[1]Kirna       |11:58:40 | 01-01-2027| mission music-minutes-30: sudah diklaim
-[1]Kirna       |11:58:40 | 01-01-2027| mission anime-completed-3: sudah diklaim
+[1]Kirna       |10:58:59 | 02-01-2027| mission music-listens-10: sudah diklaim
+[1]Kirna       |10:58:59 | 02-01-2027| mission music-minutes-30: sudah diklaim
+[1]Kirna       |10:58:59 | 02-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Kirna menjalankan: Check Eligibility
 
 --- eligibility [1]Kirna ---
-  @kirnasoraya | score=5250 rank=755
-  tasks    [###########---------] 4/7
+  @kirnasoraya | score=5290 rank=738
+  tasks    [##########----------] 5/10
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Kirna menjalankan: Read Manga
-[1]Kirna       |11:58:42 | 01-01-2027| manga: 0/13 chapter belum completed
+[1]Kirna       |10:59:01 | 02-01-2027| manga: 0/13 chapter belum completed
 --> [1]Kirna menjalankan: Get Gift
-[1]Kirna       |11:58:44 | 01-01-2027| gift: 3/12 belum diterima
-[1]Kirna       |11:58:45 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kirna       |11:58:47 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kirna       |11:58:50 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kirna       |10:59:02 | 02-01-2027| gift: 3/12 belum diterima
+[1]Kirna       |10:59:03 | 02-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kirna       |10:59:05 | 02-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kirna       |10:59:08 | 02-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Kirna menjalankan: Setup Profile
-[1]Kirna       |11:58:52 | 01-01-2027| profile: bio="https://x.com/kirnasoraya" fav=mony rewardAt=1791693587
-[1]Kirna       |11:58:52 | 01-01-2027| profile: bonus sudah diklaim, skip
+[1]Kirna       |10:59:10 | 02-01-2027| profile: bio="https://x.com/kirnasoraya" fav=mony rewardAt=1791693587
+[1]Kirna       |10:59:10 | 02-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Kirna menjalankan: Bind Wallet
-[1]Kirna       |11:58:53 | 01-01-2027| wallet: sudah terikat KWfka75mmB... (solana)
+[1]Kirna       |10:59:10 | 02-01-2027| wallet: sudah terikat KWfka75mmB... (solana)
 
 == RINGKASAN ==
-- Kirna: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Kirna: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
